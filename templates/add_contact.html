@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+<div class="col-md-6">
+
+<div class="card shadow">
+<div class="card-body">
+
+<h4 class="mb-3">Add Contact</h4>
+
+<form method="POST">
+    {{ form.hidden_tag() }}
+
+    <div class="mb-3">
+        <label>Name</label>
+        {{ form.name(class="form-control") }}
+    </div>
+
+    <div class="mb-3">
+        <label>Phone</label>
+        {{ form.phone(class="form-control") }}
+    </div>
+
+    <div class="d-grid">
+        {{ form.submit(class="btn btn-primary") }}
+    </div>
+</form>
+
+<hr>
+<a href="/dashboard" class="btn btn-secondary">Back</a>
+
+</div>
+</div>
+
+</div>
+</div>
+{% endblock %}

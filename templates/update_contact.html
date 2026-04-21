@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+<div class="col-md-6">
+
+<div class="card shadow">
+<div class="card-body">
+
+<h4 class="mb-3">Update Contact</h4>
+
+<form method="POST">
+
+    <div class="mb-3">
+        <label>Name</label>
+        <input type="text" name="name" value="{{ contact.name }}" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+        <label>Phone</label>
+        <input type="text" name="phone" value="{{ contact.phone }}" class="form-control" required>
+    </div>
+
+    <div class="d-grid">
+        <button class="btn btn-warning">Update</button>
+    </div>
+
+</form>
+
+<hr>
+<a href="/dashboard" class="btn btn-secondary">Back</a>
+
+</div>
+</div>
+
+</div>
+</div>
+{% endblock %}

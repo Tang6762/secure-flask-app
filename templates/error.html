@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center mt-5">
+
+<h1 class="text-danger">
+    {% if message == "Page not found" %}
+        404 - Page Not Found
+    {% else %}
+        500 - Server Error
+    {% endif %}
+</h1>
+<p class="lead">{{ message }}</p>
+
+<a href="/" class="btn btn-dark">Go Home</a>
+
+</div>
+{% endblock %}
